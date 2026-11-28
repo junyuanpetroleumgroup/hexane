@@ -1,7 +1,7 @@
 {
   "settings": {
     "name": "n-Hexane.com",
-    "currentPage": "productspecs_96percent.html",
+    "currentPage": "index.html",
     "theme": {
       "name": "commercem4",
       "title": "CommerceM4",
@@ -88,7 +88,7 @@
     "index.html": {
       "settings": {
         "main": true,
-        "title": "Largest n-Hexane Manufacturer & Exporter in China | n-Hexane.com",
+        "title": "Largest n-Hexane Manufacturer & Supplier in China | n-Hexane.com",
         "meta_descr": "Largest n-hexane manufacturer in China: 800,000 tons annual capacity, Dongying. n-hexane 60%, 80%, 90%, 99% (CAS 110-54-3). Drums, ISO tanks and bulk.",
         "header_custom": "<meta name=\"msvalidate.01\" content=\"4BCF59B2C0C6A7694A608869CA64AAB0\" />",
         "footer_custom": "",
