@@ -79,7 +79,7 @@
     "sitemapSwitcher": "on",
     "imageResize": true,
     "mbrsiteDomain": "gm9pbia15w",
-    "publishChangesOnly": true,
+    "publishChangesOnly": false,
     "chatbutton": {},
     "usedWebp": false,
     "publishEditFolder": false
