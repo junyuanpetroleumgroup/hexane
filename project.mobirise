@@ -1,7 +1,7 @@
 {
   "settings": {
     "name": "n-Hexane.com",
-    "currentPage": "product_specifications_60percent.html",
+    "currentPage": "index.html",
     "theme": {
       "name": "commercem4",
       "title": "CommerceM4",
@@ -78,7 +78,7 @@
     "google-analytics": "<!-- Global site tag (gtag.js) - Google Analytics -->\r\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-126822454-1\"></script>\r\n<script>\r\n  window.dataLayer = window.dataLayer || [];\r\n  function gtag(){dataLayer.push(arguments);}\r\n  gtag('js', new Date());\r\n\r\n  gtag('config', 'UA-126822454-1');\r\n</script>",
     "sitemapSwitcher": "on",
     "imageResize": true,
-    "mbrsiteDomain": "uwref5dhuo",
+    "mbrsiteDomain": "m4am0hbhqe",
     "publishChangesOnly": false,
     "chatbutton": {
       "phone": "+8617810300898",
@@ -86,12 +86,12 @@
       "size": "65px",
       "backgroundColor": "#e5ddd5",
       "position": "left",
-      "popupMessage": "Welcome! We are China's largest n-Hexane manufacturer.\nTell us your required purity, volume and destination port, and we will send a quotation, TDS and COA.",
+      "popupMessage": "Hi, welcome! Looking for n-Hexane? Tell us the purity and destination port, and we'll send you a quotation, TDS and COA.",
       "showPopup": true,
       "showOnIE": true,
-      "autoOpenTimeout": "8",
+      "autoOpenTimeout": "0",
       "headerColor": "#290f91",
-      "headerTitle": "n-Hexane Quote? Chat with Us",
+      "headerTitle": "n-Hexane Manufacturer – Chat with Us",
       "placeholder": "Type here",
       "zIndex": 10,
       "enabled": true
