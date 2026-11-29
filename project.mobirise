@@ -78,7 +78,7 @@
     "google-analytics": "<!-- Global site tag (gtag.js) - Google Analytics -->\r\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-126822454-1\"></script>\r\n<script>\r\n  window.dataLayer = window.dataLayer || [];\r\n  function gtag(){dataLayer.push(arguments);}\r\n  gtag('js', new Date());\r\n\r\n  gtag('config', 'UA-126822454-1');\r\n</script>",
     "sitemapSwitcher": "on",
     "imageResize": true,
-    "mbrsiteDomain": "m4am0hbhqe",
+    "mbrsiteDomain": "6njzvvjlcp",
     "publishChangesOnly": false,
     "chatbutton": {
       "phone": "+8617810300898",
@@ -91,7 +91,7 @@
       "showOnIE": true,
       "autoOpenTimeout": "0",
       "headerColor": "#290f91",
-      "headerTitle": "n-Hexane Manufacturer – Chat with Us",
+      "headerTitle": "Chat with Our n-Hexane Team",
       "placeholder": "Type here",
       "zIndex": 10,
       "enabled": true
